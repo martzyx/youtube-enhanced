@@ -15,3 +15,4 @@ console.log(sum);
 function sumArrayItems(arr) {
     return arr.reduce((sum, item) => sum + Number(item), 0);
 }
+test
